@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>branch</title>
+</head>
+<body>
+    <h1>[git branch/types]</h1>
+    <p>there can be various branchces for same and change in any branch can't effect the other</p>
+    <ol type="1">
+        <li>[git branch]- is used to check the all branches present for directory</li>
+        
+        <li>[git branch (new branch name)]- to create the new branch</li>
+        
+        <li>[git checkout(new branch name)]- to switch to specific branch</li>
+        
+        <li>[git switch (new branch name)]- also to switch to specific branch</li>
+        
+        <li>[git checkout -b (new branch name)]- to create and switch hto new branch simultaneously<br>
+                     {-b}:- tells that if branch not exist previously, then create it first.
+             </li>
+        
+        <li>[git switch -c (new branch name)]- to create and switch hto new branch simultaneously<br>
+                     {-c}:- tells that if branch not exist previously, then create it first.</li>
+        
+        <li>[git branch -d (existing branch name)]- to delete the specific branch</li>
+    </ol>
+    <p>after creating branch do:-</p>
+     <ol type="1">
+        <li>git add .</li>
+        <li>git commit -m "message"</li>
+        <li>git push -u origin (branch name)</li>
+     </ol>
+     <p>after that to merge branch to main branch</p>
+       <ol type="1">
+        <li>git switch/checkout main</li>
+        <li>git merge (branch name to merge)</li>
+       </ol>
+</body>
+</html>
